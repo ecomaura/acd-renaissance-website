@@ -1,6 +1,6 @@
 (function(){
 var d=document,h=d.querySelector('.hdr'),n=d.querySelector('.nav'),b=d.querySelector('.burger'),s=d.querySelector('.scrim'),p=d.querySelector('.pbar');
-function tg(o){n.classList.toggle('open',o);s.classList.toggle('on',o);b.setAttribute('aria-expanded',o);d.body.style.overflow=o?'hidden':''}
+function tg(o){n.classList.toggle('open',o);s.classList.toggle('on',o);b.setAttribute('aria-expanded',o);b.classList.toggle('x',o);d.body.style.overflow=o?'hidden':''}
 b.addEventListener('click',function(){tg(!n.classList.contains('open'))});s.addEventListener('click',function(){tg(false)});
 d.addEventListener('keydown',function(e){if(e.key==='Escape')tg(false)});
 n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){tg(false)})});
